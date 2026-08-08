@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Download this game for PC, PS4, or Xbox — GameBox.">
+    <title>Download Game — GameBox</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/downloads.css">
+</head>
+<body>
+    <!-- Animated particle background -->
+    <div class="animated-bg" id="animatedBg" aria-hidden="true"></div>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar" id="navbar" aria-label="Primary">
+            <div class="nav-container">
+                <a href="index.html" class="logo" aria-label="GameBox home">
+                    <i class="fas fa-gamepad" aria-hidden="true"></i>
+                    <span>GameBox</span>
+                </a>
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="index.html#videos" class="nav-link">Videos</a></li>
+                    <li class="nav-item"><a href="downloads.html" class="nav-link active">Downloads</a></li>
+                    <li class="nav-item"><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
+                    <i class="fas fa-bars" aria-hidden="true"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div class="page-wrap">
+        <!-- Back link -->
+        <div class="detail-back">
+            <a href="downloads.html" class="back-link">
+                <i class="fas fa-arrow-left" aria-hidden="true"></i> Back to all games
+            </a>
+        </div>
+
+        <!-- Detail content (populated by JS) -->
+        <div class="detail-container" id="detailContainer"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> GameBox. All rights reserved.</p>
+        <p class="footer-sub">Crafted with love for the gaming community.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/games-data.js"></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/game-detail.js" defer></script>
+</body>
+</html>
